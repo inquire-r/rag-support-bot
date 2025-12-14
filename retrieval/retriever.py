@@ -29,7 +29,7 @@ Context:
 
 Question:
 {question}
-"""
+""" 
 
         response = client.chat.completions.create(
             model=self.model,
@@ -44,3 +44,6 @@ Question:
             "answer":  response.choices[0].message.content,
             "sources": list({c["parent_url"] for c in chunks})
         }
+
+
+print(">>> retriever.py initialized (NEW OpenAI client) <<<")
