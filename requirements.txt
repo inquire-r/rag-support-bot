@@ -6,3 +6,5 @@ sentence-transformers
 faiss-cpu
 numpy
 openai==1.30.1
+
+
